@@ -1,0 +1,9 @@
+# Example environment variables for local development
+# Copy this file to .dev.vars for local testing
+
+# Optional: Custom configuration
+# MAX_REQUESTS_PER_MINUTE=100
+# HIGH_RISK_THRESHOLD=50
+
+# Note: Workers AI and Durable Objects bindings are configured in wrangler.toml
+# No API keys needed - authentication is automatic via Cloudflare account
